@@ -7,7 +7,7 @@ characters, phased grow/pose/drift, rendered frame-by-frame in Python.
 This sample runs the same recipe live in the browser — no video, no libraries.
 
 - One parametric rose (stem tube, folded leaves, sepals, 5 petal layers with
-  cup + tip-roll), sampled into ~49,000 glyphs
+  cup + tip-roll), sampled into ~75,000 glyphs
 - Each glyph carries a bud pose and a bloom pose; the bloom is a morph
 - WebGL point sprites with a character atlas, additive glow on black
 - Timeline: grow stem → leaves → form bud → bloom → glyphs drift → loop
